@@ -1,38 +1,56 @@
 # Power-Bi-sales-dashboard-Javad-Eyewear-Group.Inc
+
 End-to-end Power BI project analyzing merchandise sales trends, product performance, customer demographics, and geographic insights using DAX, Power Query, and data visualization.
 
-📊 Merchandise Sales Analytics Dashboard – Built with Microsoft Power BI
+📊 **Merchandise Sales Analytics Dashboard – Built with Microsoft Power BI**
+
 This project showcases an end-to-end Merchandise Sales Analytics Dashboard developed to evaluate the performance of a newly launched product line in the eyewear industry.
 With the introduction of our own merchandise, this dashboard aims to provide data-driven insights into sales performance, customer behavior, and operational efficiency, enabling better strategic decision-making.
-________________________________________
-🎯 **Business Objective**
+
+---
+
+## 📁 Files
+
+| File | Description |
+|---|---|
+| `pic-01.jpg` | Dashboard preview (screenshot) |
+| `README.md` | Project documentation (this file) |
+| `LICENSE` | MIT License |
+
+> ⚠️ **The `.pbix` file is not in this repo yet.** The dashboard itself needs to be uploaded
+> before anyone can open it — see "To do" below.
+
+---
+
+## 🎯 **Business Objective**
 
 After launching a new line of merchandise, the goal of this analysis is to **monitor performance, identify growth opportunities, and uncover actionable insights** from sales data.
 
 This dashboard is designed to answer critical business questions such as:
 
-•	What are the **overall sales trends over time**?
+• What are the **overall sales trends over time**?
 
-•	Which **product categories** generate the highest revenue?
+• Which **product categories** generate the highest revenue?
 
-•	What are the **most and least popular products**?
+• What are the **most and least popular products**?
 
-•	How does **geographic location** impact sales performance?
+• How does **geographic location** impact sales performance?
 
-•	What is the effect of **international vs local sales**?
+• What is the effect of **international vs local sales**?
 
-•	Who are the **key customer segments (age groups)**?
+• Who are the **key customer segments (age groups)**?
 
-•	How do **ratings and customer satisfaction** relate to sales?
+• How do **ratings and customer satisfaction** relate to sales?
 
-•	What trends exist in **shipping costs and operational expenses**?
+• What trends exist in **shipping costs and operational expenses**?
 
-•	How do **pricing strategies (discounts/promotions)** influence demand?
+• How do **pricing strategies (discounts/promotions)** influence demand?
 
-•	Are there any patterns in **repeat purchases and order behavior**?
+• Are there any patterns in **repeat purchases and order behavior**?
 
-________________________________________
-**🔍 Dashboard Overview**
+---
+
+## 🔍 **Dashboard Overview**
 
 The dashboard provides a comprehensive and interactive view of sales performance through the following components:
 
@@ -42,9 +60,7 @@ High-level metrics summarizing business performance:
 
 **Total Sales**: 856.46K
 
-Local: 470K (69%)
-
-International: 387K (31%)
+Local: 470K (55%) · International: 387K (45%)
 
 **Total Orders**: 7.39K
 
@@ -148,7 +164,23 @@ Location
 
 This allows for deep-dive analysis and customized insights.
 
-**🎨 Design & User Experience**
+---
+
+## 🖼️ **Dashboard Preview**
+
+![Merchandise Sales Dashboard](pic-01.jpg)
+
+---
+
+## 🚀 **How to Use**
+
+1. Download the `.pbix` file (once uploaded).
+2. Open it in **Power BI Desktop**.
+3. Use the slicers (Year-Month, Product Category, Rating, Location) to explore the data.
+
+---
+
+## 🎨 **Design & User Experience**
 
 Modern dark-themed UI for better readability
 
@@ -160,7 +192,9 @@ Fully interactive and user-driven exploration
 
 Structured layout separating KPIs, trends, and detailed insights
 
-**💡 Key Insights Enabled**
+---
+
+## 💡 **Key Insights Enabled**
 
 This dashboard empowers stakeholders to:
 
@@ -175,8 +209,10 @@ Evaluate the impact of international expansion
 Optimize shipping and operational costs
 
 Improve customer satisfaction and retention strategies
-________________________________________
-**🛠️ Tools & Technologies**
+
+---
+
+## 🛠️ **Tools & Technologies**
 
 Microsoft Power BI
 
@@ -196,3 +232,9 @@ Business Intelligence & Analytics – transforming raw data into actionable insi
 
 KPI Development & Performance Tracking
 
+---
+
+## 📬 **Author**
+
+Developed by **Javad Lotfi**
+📧 j.lotfi2030@gmail.com
